@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arexify Sports — A sports lab in your pocket</title>
+  <meta name="description" content="Arexify Sports is an iOS sports-performance app. On-device pose AI measures vertical jump, side jump, sprint, change of direction, and reaction time from the iPhone camera.">
+  <meta name="theme-color" content="#070910">
+  <link rel="icon" href="assets/arexify-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app-landing.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">
+        <img src="assets/arexify-logo.png" alt="Arexify Sports">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="sr-only">Open menu</span>
+        <i></i><i></i>
+      </button>
+      <nav id="site-menu" class="menu">
+        <a href="#tests">Tests</a>
+        <a href="#tests" data-jump="pose">Pose</a>
+        <a href="#tests" data-jump="agility">Court</a>
+        <a href="#method">Method</a>
+        <a class="btn btn-lime btn-sm" href="#tests">Watch the tests</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="mesh" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> iOS application · Pose AI</p>
+          <h1>A sports lab<br><span>in your pocket.</span></h1>
+          <p class="lede">Arexify Sports turns an iPhone camera into a testing tool for coaches and athletes. Pose detection runs on the device and measures the rep.</p>
+          <div class="actions">
+            <a class="btn btn-lime" href="#tests">Watch the tests</a>
+            <a class="btn btn-ghost" href="#about">Read the intro</a>
+          </div>
+          <ul class="hero-points">
+            <li>Vertical jump, side jump, sprint</li>
+            <li>Change of direction and reaction</li>
+            <li>Save locally or upload to the academy</li>
+          </ul>
+        </div>
+
+        <div class="stage">
+          <div class="fan" aria-hidden="false">
+            <figure class="device device-back">
+              <div class="screen">
+                <img src="assets/posters/side-jump.jpg" alt="Side jump test. Pose tracking outlines an athlete between left and right markers.">
+              </div>
+            </figure>
+            <figure class="device device-front">
+              <div class="screen">
+                <video
+                  src="assets/videos/vertical-jump.mp4"
+                  poster="assets/posters/vertical-jump.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                  preload="metadata"
+                  aria-label="Vertical jump test. Pose tracking follows an athlete through a countermovement jump."
+                ></video>
+              </div>
+            </figure>
+            <figure class="device device-back">
+              <div class="screen">
+                <img src="assets/posters/pose-view.jpg" alt="Pose View during table tennis, with live shoulder and elbow angles.">
+              </div>
+            </figure>
+          </div>
+          <ul class="floaters">
+            <li class="floater">
+              <span>On device</span>
+              <strong>Pose AI stays on the iPhone</strong>
+            </li>
+            <li class="floater">
+              <span>Jump</span>
+              <strong>Height and power from the camera</strong>
+            </li>
+            <li class="floater">
+              <span>Court</span>
+              <strong>Speed without gates</strong>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <nav class="rail" aria-label="Jump to a test">
+      <div class="wrap rail-row">
+        <a href="#tests" data-jump="jump"><small>01</small><strong>Vertical jump</strong></a>
+        <a href="#tests" data-jump="side"><small>02</small><strong>Side jump</strong></a>
+        <a href="#tests" data-jump="pose"><small>03</small><strong>Pose view</strong></a>
+        <a href="#tests" data-jump="agility"><small>04</small><strong>Running &amp; agility</strong></a>
+        <a href="#tests" data-jump="tgmd"><small>05</small><strong>TGMD running</strong></a>
+      </div>
+    </nav>
+
+    <section class="intro" id="about">
+      <div class="wrap">
+        <div class="story">
+          <div>
+            <p class="eyebrow eyebrow-dark">Application intro</p>
+            <h2>A phone camera, turned into a testing tool.</h2>
+            <p class="lead">Arexify Sports is a sports-performance app that turns a phone camera into a testing tool for coaches and athletes. It uses on-device pose detection to measure movements such as vertical jump, side jump, sprint, change of direction, and reaction time, without force plates or timing gates.</p>
+          </div>
+          <aside class="academy">
+            <p class="eyebrow">Academy</p>
+            <h3>Test on the floor. Keep the report.</h3>
+            <p>Camera-based athletic testing on iPhone — for jumps, speed, agility, and reaction — with on-device pose AI. Each result can stay on the phone or upload to the academy platform.</p>
+          </aside>
+        </div>
+
+        <div class="cards">
+          <a class="card" href="#tests" data-jump="jump">
+            <span class="card-index">01</span>
+            <h3>Vertical jump</h3>
+            <p>CMJ on iPhone. The camera and pose AI find each jump and report height and power.</p>
+            <span class="card-go">Play the test</span>
+          </a>
+          <a class="card" href="#tests" data-jump="side">
+            <span class="card-index">02</span>
+            <h3>Side jump</h3>
+            <p>Hop left and right on a timer. Pace, balance, and hop metrics go to the academy platform.</p>
+            <span class="card-go">Play the test</span>
+          </a>
+          <a class="card" href="#tests" data-jump="pose">
+            <span class="card-index">03</span>
+            <h3>Pose view</h3>
+            <p>Portable motion capture. Live pose and joint angles, then a local angle report.</p>
+            <span class="card-go">Play the test</span>
+          </a>
+          <a class="card" href="#tests" data-jump="agility">
+            <span class="card-index">04</span>
+            <h3>Running &amp; agility</h3>
+            <p>Speed and change of direction on a virtual court, with the camera in place of timing gates.</p>
+            <span class="card-go">Play the test</span>
+          </a>
+          <a class="card" href="#tests" data-jump="tgmd">
+            <span class="card-index">05</span>
+            <h3>TGMD running</h3>
+            <p>How mature is the running pattern? Filmed from the side, three features are scored.</p>
+            <span class="card-go">Play the test</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab" id="tests">
+      <div class="wrap">
+        <div class="lab-head">
+          <div>
+            <p class="eyebrow">Inside the app</p>
+            <h2>Five tests. One camera.</h2>
+          </div>
+          <button class="sound" type="button" data-sound aria-pressed="false">Sound off</button>
+        </div>
+
+        <div class="lab-layout">
+          <div class="switcher" role="tablist" aria-label="App tests">
+            <button type="button" role="tab" id="tab-jump" data-tab="jump" aria-controls="panel-jump" aria-selected="true">
+              <span class="num">01</span>
+              <span><strong>Vertical jump</strong><small>Height and power</small></span>
+            </button>
+            <button type="button" role="tab" id="tab-side" data-tab="side" aria-controls="panel-side" aria-selected="false" tabindex="-1">
+              <span class="num">02</span>
+              <span><strong>Side jump</strong><small>Pace, balance, hops</small></span>
+            </button>
+            <button type="button" role="tab" id="tab-pose" data-tab="pose" aria-controls="panel-pose" aria-selected="false" tabindex="-1">
+              <span class="num">03</span>
+              <span><strong>Pose view</strong><small>Live joint angles</small></span>
+            </button>
+            <button type="button" role="tab" id="tab-agility" data-tab="agility" aria-controls="panel-agility" aria-selected="false" tabindex="-1">
+              <span class="num">04</span>
+              <span><strong>Running &amp; agility</strong><small>Virtual court</small></span>
+            </button>
+            <button type="button" role="tab" id="tab-tgmd" data-tab="tgmd" aria-controls="panel-tgmd" aria-selected="false" tabindex="-1">
+              <span class="num">05</span>
+              <span><strong>TGMD running</strong><small>Running pattern</small></span>
+            </button>
+          </div>
+
+          <div class="panels">
+            <article class="panel" id="panel-jump" data-panel="jump" role="tabpanel" aria-labelledby="tab-jump">
+              <figure class="device">
+                <div class="screen">
+                  <video src="assets/videos/vertical-jump.mp4" poster="assets/posters/vertical-jump.jpg" muted loop playsinline preload="metadata" aria-label="Vertical jump analysis on iPhone"></video>
+                </div>
+              </figure>
+              <div class="panel-copy">
+                <p class="eyebrow">Countermovement jump</p>
+                <h3>Vertical jump</h3>
+                <p>CMJ on iPhone: camera + pose AI finds each jump, reports height and power, and saves or uploads to the academy platform.</p>
+              </div>
+            </article>
+
+            <article class="panel" id="panel-side" data-panel="side" role="tabpanel" aria-labelledby="tab-side" hidden>
+              <figure class="device">
+                <div class="screen">
+                  <video src="assets/videos/side-jump.mp4" poster="assets/posters/side-jump.jpg" muted loop playsinline preload="none" aria-label="Side jump test with left and right hop tracking"></video>
+                </div>
+              </figure>
+              <div class="panel-copy">
+                <p class="eyebrow">Timed hops</p>
+                <h3>Side jump</h3>
+                <p>Side jump on iPhone: hop left and right on a timer while the camera tracks each rep and sends pace, balance, and hop metrics to the academy platform.</p>
+              </div>
+            </article>
+
+            <article class="panel" id="panel-pose" data-panel="pose" role="tabpanel" aria-labelledby="tab-pose" hidden>
+              <figure class="device">
+                <div class="screen">
+                  <video src="assets/videos/pose-view.mp4" poster="assets/posters/pose-view.jpg" muted loop playsinline preload="none" aria-label="Pose View tracking joint angles during table tennis"></video>
+                </div>
+              </figure>
+              <div class="panel-copy">
+                <p class="eyebrow">Motion capture, portable</p>
+                <h3>Pose view</h3>
+                <p>Pose View turns the phone into portable motion capture: live pose and angles while you move, then a local angle report for coaches and review.</p>
+                <dl class="readout">
+                  <div><dt>Left shoulder</dt><dd>34°</dd></div>
+                  <div><dt>Right shoulder</dt><dd>35°</dd></div>
+                  <div><dt>Left elbow</dt><dd>97°</dd></div>
+                  <div><dt>Tracked</dt><dd>14 joints</dd></div>
+                </dl>
+                <p class="sample">Sample frame from the table-tennis rally. Tracking: Good.</p>
+              </div>
+            </article>
+
+            <article class="panel panel-wide" id="panel-agility" data-panel="agility" role="tabpanel" aria-labelledby="tab-agility" hidden>
+              <figure class="cinema">
+                <video src="assets/videos/agility.mp4" poster="assets/posters/agility.jpg" muted loop playsinline preload="none" aria-label="Virtual court agility test. An athlete runs toward the far line."></video>
+              </figure>
+              <div class="panel-copy">
+                <p class="eyebrow">Virtual court</p>
+                <h3>Running &amp; agility</h3>
+                <p>This part of the app covers speed and change-of-direction tests on a virtual court, using the phone camera and pose tracking instead of timing gates.</p>
+                <p class="sample">In this recording the overlay draws the lane — two 4 m segments — and starts the rep when the athlete cuts the line.</p>
+              </div>
+            </article>
+
+            <article class="panel" id="panel-tgmd" data-panel="tgmd" role="tabpanel" aria-labelledby="tab-tgmd" hidden>
+              <figure class="device">
+                <div class="screen screen-contain">
+                  <video src="assets/videos/tgmd.mp4" poster="assets/posters/tgmd.jpg" muted loop playsinline preload="none" aria-label="TGMD running test scoring a stride from the side"></video>
+                </div>
+              </figure>
+              <div class="panel-copy">
+                <p class="eyebrow">Running pattern</p>
+                <h3>TGMD running</h3>
+                <p>The TGMD Running test measures how mature a person’s running pattern is. The runner is filmed from the side, and pose tracking follows the arms and legs through each stride. Three features are scored.</p>
+                <dl class="readout">
+                  <div><dt>Both feet off the ground</dt><dd>False</dd></div>
+                  <div><dt>Free leg ~90°, foot near the buttocks</dt><dd>True</dd></div>
+                </dl>
+                <p class="sample">Sample frame · Cycle 1. Tap through the cycles in the test to review each one.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="method">
+      <div class="wrap">
+        <div class="method-head">
+          <p class="eyebrow eyebrow-dark">A session</p>
+          <h2>Set the phone. Move. Read the rep.</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <h3>Frame the athlete</h3>
+            <p>Prop the iPhone where the test can see the body. Face on for a jump. Side on for a running pattern. Wherever Pose View can follow the joints.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <h3>Let pose AI follow</h3>
+            <p>Detection runs on the device. The overlay marks the body, counts the rep, and keeps the timing with the movement.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>Keep the report</h3>
+            <p>Height, power, hop metrics, joint angles, or stride scores. Leave them on the phone or send them to the academy platform.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="close" id="academy">
+      <div class="wrap">
+        <div class="close-panel">
+          <div>
+            <p class="eyebrow">Arexify Sports</p>
+            <h2>A lab that fits in a pocket.</h2>
+            <p>Built for coaches and athletes who need a testing tool on the session floor. An iPhone, a camera, and pose AI that stays on the device.</p>
+            <a class="btn btn-lime" href="#tests">Replay the tests</a>
+          </div>
+          <figure class="device device-close">
+            <div class="screen">
+              <video src="assets/videos/pose-view.mp4" poster="assets/posters/pose-view.jpg" muted loop playsinline preload="none" aria-label="Pose View on iPhone during a table-tennis rally"></video>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="#top">
+        <img src="assets/arexify-logo.png" alt="Arexify Sports">
+      </a>
+      <p>iOS sports-performance testing · on-device pose AI</p>
+      <p><a href="index.html">Earlier layout</a> · © 2026 Arexify Sports</p>
+    </div>
+  </footer>
+
+  <script src="app-landing.js"></script>
+</body>
+</html>
