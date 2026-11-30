@@ -20,24 +20,23 @@ if (toggle && nav && menu) {
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const videos = document.querySelectorAll("video");
 
-if (!reduceMotion && "IntersectionObserver" in window) {
+function playVideo(video) {
+  const pending = video.play();
+  if (pending) pending.catch(() => {});
+}
+
+if ("IntersectionObserver" in window) {
   const player = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       const video = entry.target;
-      if (entry.isIntersecting) {
-        video.play().catch(() => {});
-      } else {
-        video.pause();
-      }
+      if (entry.isIntersecting) playVideo(video);
+      else video.pause();
     });
-  }, { threshold: 0.35 });
+  }, { threshold: 0 });
 
   videos.forEach((video) => player.observe(video));
 } else {
-  videos.forEach((video) => {
-    video.removeAttribute("autoplay");
-    video.pause();
-  });
+  videos.forEach(playVideo);
 }
 
 document.querySelectorAll("[data-sound]").forEach((button) => {
